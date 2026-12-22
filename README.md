@@ -63,5 +63,6 @@ Notes :
 | HexEdit 1.4 | Hex editor | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
 | MacTools 6.3.1 | File system interaction | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
 | ResEdit 4.0 | Edit files resource forks | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
+| Snooper 2.0 | Macintosh hardware tests and benchmarks | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
 | StuffIt Lite 3.6 | Archives management | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
 | ZTerm 1.0.1 | Modem and serial port terminal | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
