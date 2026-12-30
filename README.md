@@ -48,6 +48,7 @@ Notes :
 | Name | Description | Test computer | OS versions |
 | ---- | ----------- | ------------- | ----------- |
 | MacsBug 6.2.2 | Debugger | Macintosh SE FDHD | System 6.0.8, System 7.5.3 |
+| Macintosh Programmer's Workshop 3.3 | Integrated Development Environment | Basilisk II emulator | System 7.5.3 |
 
 ### Text editors
 
